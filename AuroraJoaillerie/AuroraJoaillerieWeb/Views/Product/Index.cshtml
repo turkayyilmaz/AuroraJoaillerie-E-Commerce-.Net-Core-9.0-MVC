@@ -1,0 +1,151 @@
+﻿@model ProductListViewModel
+@{
+	ViewData["Title"] = "Ürünler";
+}
+
+<div class="flex flex-col md:flex-row gap-8">
+	<!-- Sidebar for Categories (Left) -->
+	@await Component.InvokeAsync("_Category")
+	<!-- Products Grid and Pagination (Right) -->
+	<section class="w-full md:w-3/4 lg:w-4/5">
+		<!-- Products Grid -->
+		<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+			@foreach (var item in Model.Products)
+			{
+				<!-- Product Card 1 -->
+				<div class="bg-dark-secondary rounded-lg overflow-hidden shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+					<img src="https://placehold.co/400x400/2c2c2c/e0e0e0?text=@item.ProductName" alt="Product Image" class="w-full h-56 object-cover">
+					<div class="p-5">
+						<h4 class="font-serif text-xl font-bold text-white mb-2">@item.ProductName</h4>
+						<p class="text-light-text mb-4">@item.ShortDescription</p>
+						<div class="flex justify-between items-center">
+							<span class="text-2xl font-bold text-brand-gold">@item.Price.ToString("C")</span>
+							<form asp-page="/Cart" method="post">
+								<input type="hidden" asp-for="@item.ProductId" name="Id" />
+								<button type="submit" class="bg-brand-gold text-dark-primary font-bold py-2 px-4 rounded-sm hover:bg-opacity-90 transition-colors duration-300 text-sm">SEPETE EKLE</button>
+							</form>
+						</div>
+					</div>
+				</div>
+			}
+		</div>
+		@{
+			var cat = Model.CurrentCategory;
+		}
+
+		@if (Model.PageInfo.TotalPages > 1)
+		{
+			<nav aria-label="Page navigation" class="flex justify-end mt-6">
+				<ul class="inline-flex items-center gap-1 text-sm">
+					<!-- Previous -->
+					<li>
+						<a asp-controller="Product" asp-action="Index"
+						   asp-route-page="@(Model.PageInfo.CurrentPage - 1)"
+						   asp-route-category="@cat"
+						   class="px-3 py-2 rounded-l-lg transition-colors duration-200
+			                              @(Model.PageInfo.HasPreviousPage ? "text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary" : "opacity-40 pointer-events-none text-dark-primary bg-dark-secondary")">
+							Önceki
+						</a>
+					</li>
+
+					@{
+						int currentPage = Model.PageInfo.CurrentPage;
+						int totalPages = Model.PageInfo.TotalPages;
+					}
+					<!-- Sayfa sayısı azsa direkt göster -->
+					@if (totalPages <= 7)
+					{
+						for (int i = 1; i <= totalPages; i++)
+						{
+							<li>
+								<a href="@Url.Action("Index", new { page = i, category = cat })"
+								   class="px-3 py-2 rounded transition-colors duration-200 @(i == currentPage ? "bg-brand-gold text-dark-primary" : "text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary")">
+									@i
+								</a>
+							</li>
+						}
+					}
+					else if (currentPage <= 4)
+					{
+						for (int i = 1; i <= 5; i++)
+						{
+							<li>
+								<a href="@Url.Action("Index", new { page = i, category = cat })"
+								   class="px-3 py-2 rounded transition-colors duration-200 @(i == currentPage ? "bg-brand-gold text-dark-primary" : "text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary")">
+									@i
+								</a>
+							</li>
+						}
+						<li><span class="px-3 py-2 text-gray-600">...</span></li>
+						<li>
+							<a href="@Url.Action("Index", new { page = totalPages, category = cat })"
+							   class="px-3 py-2 rounded text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary">
+								@totalPages
+							</a>
+						</li>
+					}
+					else if (currentPage >= totalPages - 3)
+					{
+						<li>
+							<a href="@Url.Action("Index", new { page = 1, category = cat })"
+							   class="px-3 py-2 rounded text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary">
+								1
+							</a>
+						</li>
+						<li><span class="px-3 py-2 text-gray-600">...</span></li>
+						@for (int i = totalPages - 4; i <= totalPages; i++)
+						{
+							<li>
+								<a href="@Url.Action("Index", new { page = i, category = cat })"
+								   class="px-3 py-2 rounded transition-colors duration-200 @(i == currentPage ? "bg-brand-gold text-dark-primary" : "text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary")">
+									@i
+								</a>
+							</li>
+						}
+					}
+					else
+					{
+						<li>
+							<a href="@Url.Action("Index", new { page = 1, category = cat })"
+							   class="px-3 py-2 rounded text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary">
+								1
+							</a>
+						</li>
+						<li><span class="px-3 py-2 text-gray-600">...</span></li>
+						@for (int i = currentPage - 1; i <= currentPage + 1; i++)
+						{
+							<li>
+								<a href="@Url.Action("Index", new { page = i, category = cat })"
+								   class="px-3 py-2 rounded transition-colors duration-200 @(i == currentPage ? "bg-brand-gold text-dark-primary" : "text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary")">
+									@i
+								</a>
+							</li>
+						}
+						<li><span class="px-3 py-2 text-gray-600">...</span></li>
+						<li>
+							<a href="@Url.Action("Index", new { page = totalPages, category = cat })"
+							   class="px-3 py-2 rounded text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary">
+								@totalPages
+							</a>
+						</li>
+					}
+
+
+					<!-- Next -->
+					<li>
+						<a asp-controller="Product" asp-action="Index"
+						   asp-route-page="@(Model.PageInfo.CurrentPage + 1)"
+						   asp-route-category="@cat"
+						   class="px-3 py-2 rounded-r-lg transition-colors duration-200
+			                              @(Model.PageInfo.HasNextPage ? "text-brand-gold bg-dark-secondary hover:bg-brand-gold hover:text-dark-primary" : "opacity-40 pointer-events-none text-dark-primary bg-dark-secondary")">
+							Sonraki
+						</a>
+					</li>
+				</ul>
+			</nav>
+		}
+
+
+	</section>
+
+</div>

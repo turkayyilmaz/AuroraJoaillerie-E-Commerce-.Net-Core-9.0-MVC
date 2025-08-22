@@ -1,0 +1,285 @@
+wwwroot\assets\css\bootstrap.css
+wwwroot\assets\css\bootstrap.css.map
+wwwroot\assets\css\bootstrap.min.css
+wwwroot\assets\css\bootstrap.min.css.map
+wwwroot\assets\css\icons.css
+wwwroot\assets\css\icons.css.map
+wwwroot\assets\css\icons.min.css
+wwwroot\assets\css\icons.min.css.map
+wwwroot\assets\css\theme.css
+wwwroot\assets\css\theme.css.map
+wwwroot\assets\css\theme.min.css
+wwwroot\assets\css\theme.min.css.map
+wwwroot\assets\fonts\dripicons-v2.eot
+wwwroot\assets\fonts\dripicons-v2.svg
+wwwroot\assets\fonts\dripicons-v2.ttf
+wwwroot\assets\fonts\dripicons-v2.woff
+wwwroot\assets\fonts\fa-brands-400.eot
+wwwroot\assets\fonts\fa-brands-400.svg
+wwwroot\assets\fonts\fa-brands-400.ttf
+wwwroot\assets\fonts\fa-brands-400.woff
+wwwroot\assets\fonts\fa-brands-400.woff2
+wwwroot\assets\fonts\fa-regular-400.eot
+wwwroot\assets\fonts\fa-regular-400.svg
+wwwroot\assets\fonts\fa-regular-400.ttf
+wwwroot\assets\fonts\fa-regular-400.woff
+wwwroot\assets\fonts\fa-regular-400.woff2
+wwwroot\assets\fonts\fa-solid-900.eot
+wwwroot\assets\fonts\fa-solid-900.svg
+wwwroot\assets\fonts\fa-solid-900.ttf
+wwwroot\assets\fonts\fa-solid-900.woff
+wwwroot\assets\fonts\fa-solid-900.woff2
+wwwroot\assets\fonts\feather.svg
+wwwroot\assets\fonts\feather.ttf
+wwwroot\assets\fonts\feather.woff
+wwwroot\assets\fonts\materialdesignicons-webfont.eot
+wwwroot\assets\fonts\materialdesignicons-webfont.ttf
+wwwroot\assets\fonts\materialdesignicons-webfont.woff
+wwwroot\assets\fonts\materialdesignicons-webfont.woff2
+wwwroot\assets\images\404-error.svg
+wwwroot\assets\images\500-error.svg
+wwwroot\assets\images\bg-login.jpg
+wwwroot\assets\images\bg-register.jpg
+wwwroot\assets\images\favicon.ico
+wwwroot\assets\images\flags\french.jpg
+wwwroot\assets\images\flags\germany.jpg
+wwwroot\assets\images\flags\italy.jpg
+wwwroot\assets\images\flags\russia.jpg
+wwwroot\assets\images\flags\spain.jpg
+wwwroot\assets\images\flags\turkey.png
+wwwroot\assets\images\flags\us.jpg
+wwwroot\assets\images\maintenance.svg
+wwwroot\assets\images\media\sm-1.jpg
+wwwroot\assets\images\media\sm-2.jpg
+wwwroot\assets\images\media\sm-3.jpg
+wwwroot\assets\images\media\sm-4.jpg
+wwwroot\assets\images\media\sm-5.jpg
+wwwroot\assets\images\media\sm-6.jpg
+wwwroot\assets\images\media\sm-7.jpg
+wwwroot\assets\images\users\avatar-1.jpg
+wwwroot\assets\images\users\avatar-10.jpg
+wwwroot\assets\images\users\avatar-2.jpg
+wwwroot\assets\images\users\avatar-3.jpg
+wwwroot\assets\images\users\avatar-4.jpg
+wwwroot\assets\images\users\avatar-5.jpg
+wwwroot\assets\images\users\avatar-6.jpg
+wwwroot\assets\images\users\avatar-7.jpg
+wwwroot\assets\images\users\avatar-8.jpg
+wwwroot\assets\images\users\avatar-9.jpg
+wwwroot\assets\js\bootstrap.bundle.min.js
+wwwroot\assets\js\jquery.min.js
+wwwroot\assets\js\metismenu.min.js
+wwwroot\assets\js\simplebar.min.js
+wwwroot\assets\js\theme.js
+wwwroot\assets\js\waves.js
+wwwroot\assets\pages\advanced-plugins-demo.js
+wwwroot\assets\pages\calendar-demo.js
+wwwroot\assets\pages\chartjs-demo.js
+wwwroot\assets\pages\dashboard-demo.js
+wwwroot\assets\pages\datatables-demo.js
+wwwroot\assets\pages\fileuploads-demo.js
+wwwroot\assets\pages\gmaps-demo.js
+wwwroot\assets\pages\google-chart-demo.js
+wwwroot\assets\pages\knob-chart-demo.js
+wwwroot\assets\pages\mask-demo.js
+wwwroot\assets\pages\morris-chart-demo.js
+wwwroot\assets\pages\quilljs-demo.js
+wwwroot\assets\pages\sparklines-chart-demo.js
+wwwroot\assets\pages\sweet-alert-demo.js
+wwwroot\assets\pages\validation-demo.js
+wwwroot\assets\pages\vectormap-demo.js
+wwwroot\assets\scss\bootstrap.scss
+wwwroot\assets\scss\components\_avatar.scss
+wwwroot\assets\scss\components\_badge.scss
+wwwroot\assets\scss\components\_breadcrumb.scss
+wwwroot\assets\scss\components\_buttons.scss
+wwwroot\assets\scss\components\_card.scss
+wwwroot\assets\scss\components\_demos.scss
+wwwroot\assets\scss\components\_dropdown.scss
+wwwroot\assets\scss\components\_helper.scss
+wwwroot\assets\scss\components\_nav.scss
+wwwroot\assets\scss\components\_pagination.scss
+wwwroot\assets\scss\components\_print.scss
+wwwroot\assets\scss\components\_reboot.scss
+wwwroot\assets\scss\components\_table.scss
+wwwroot\assets\scss\components\_waves.scss
+wwwroot\assets\scss\icons.scss
+wwwroot\assets\scss\pages\_auth.scss
+wwwroot\assets\scss\pages\_pricing.scss
+wwwroot\assets\scss\plugins\bootstrap\bootstrap-grid.scss
+wwwroot\assets\scss\plugins\bootstrap\bootstrap-reboot.scss
+wwwroot\assets\scss\plugins\bootstrap\bootstrap.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_alert.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_background-variant.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_badge.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_border-radius.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_box-shadow.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_breakpoints.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_buttons.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_caret.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_clearfix.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_deprecate.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_float.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_forms.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_gradients.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_grid-framework.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_grid.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_hover.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_image.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_list-group.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_lists.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_nav-divider.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_pagination.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_reset-text.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_resize.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_screen-reader.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_size.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_table-row.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_text-emphasis.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_text-hide.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_text-truncate.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_transition.scss
+wwwroot\assets\scss\plugins\bootstrap\mixins\_visibility.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_align.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_background.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_borders.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_clearfix.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_display.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_embed.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_flex.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_float.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_overflow.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_position.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_screenreaders.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_shadows.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_sizing.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_spacing.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_stretched-link.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_text.scss
+wwwroot\assets\scss\plugins\bootstrap\utilities\_visibility.scss
+wwwroot\assets\scss\plugins\bootstrap\vendor\_rfs.scss
+wwwroot\assets\scss\plugins\bootstrap\_alert.scss
+wwwroot\assets\scss\plugins\bootstrap\_badge.scss
+wwwroot\assets\scss\plugins\bootstrap\_breadcrumb.scss
+wwwroot\assets\scss\plugins\bootstrap\_button-group.scss
+wwwroot\assets\scss\plugins\bootstrap\_buttons.scss
+wwwroot\assets\scss\plugins\bootstrap\_card.scss
+wwwroot\assets\scss\plugins\bootstrap\_carousel.scss
+wwwroot\assets\scss\plugins\bootstrap\_close.scss
+wwwroot\assets\scss\plugins\bootstrap\_code.scss
+wwwroot\assets\scss\plugins\bootstrap\_custom-forms.scss
+wwwroot\assets\scss\plugins\bootstrap\_dropdown.scss
+wwwroot\assets\scss\plugins\bootstrap\_forms.scss
+wwwroot\assets\scss\plugins\bootstrap\_functions.scss
+wwwroot\assets\scss\plugins\bootstrap\_grid.scss
+wwwroot\assets\scss\plugins\bootstrap\_images.scss
+wwwroot\assets\scss\plugins\bootstrap\_input-group.scss
+wwwroot\assets\scss\plugins\bootstrap\_jumbotron.scss
+wwwroot\assets\scss\plugins\bootstrap\_list-group.scss
+wwwroot\assets\scss\plugins\bootstrap\_media.scss
+wwwroot\assets\scss\plugins\bootstrap\_mixins.scss
+wwwroot\assets\scss\plugins\bootstrap\_modal.scss
+wwwroot\assets\scss\plugins\bootstrap\_nav.scss
+wwwroot\assets\scss\plugins\bootstrap\_navbar.scss
+wwwroot\assets\scss\plugins\bootstrap\_pagination.scss
+wwwroot\assets\scss\plugins\bootstrap\_popover.scss
+wwwroot\assets\scss\plugins\bootstrap\_print.scss
+wwwroot\assets\scss\plugins\bootstrap\_progress.scss
+wwwroot\assets\scss\plugins\bootstrap\_reboot.scss
+wwwroot\assets\scss\plugins\bootstrap\_root.scss
+wwwroot\assets\scss\plugins\bootstrap\_spinners.scss
+wwwroot\assets\scss\plugins\bootstrap\_tables.scss
+wwwroot\assets\scss\plugins\bootstrap\_toasts.scss
+wwwroot\assets\scss\plugins\bootstrap\_tooltip.scss
+wwwroot\assets\scss\plugins\bootstrap\_transitions.scss
+wwwroot\assets\scss\plugins\bootstrap\_type.scss
+wwwroot\assets\scss\plugins\bootstrap\_utilities.scss
+wwwroot\assets\scss\plugins\bootstrap\_variables.scss
+wwwroot\assets\scss\plugins\css\bootstrap-grid.css
+wwwroot\assets\scss\plugins\css\bootstrap-grid.css.map
+wwwroot\assets\scss\plugins\css\bootstrap-grid.min.css
+wwwroot\assets\scss\plugins\css\bootstrap-grid.min.css.map
+wwwroot\assets\scss\plugins\css\bootstrap-reboot.css
+wwwroot\assets\scss\plugins\css\bootstrap-reboot.css.map
+wwwroot\assets\scss\plugins\css\bootstrap-reboot.min.css
+wwwroot\assets\scss\plugins\css\bootstrap-reboot.min.css.map
+wwwroot\assets\scss\plugins\css\bootstrap.css
+wwwroot\assets\scss\plugins\css\bootstrap.css.map
+wwwroot\assets\scss\plugins\css\bootstrap.min.css
+wwwroot\assets\scss\plugins\css\bootstrap.min.css.map
+wwwroot\assets\scss\plugins\_calendar.scss
+wwwroot\assets\scss\plugins\_custom-scrollbar.scss
+wwwroot\assets\scss\plugins\_datatable.scss
+wwwroot\assets\scss\plugins\_datepicker.scss
+wwwroot\assets\scss\plugins\_daterange.scss
+wwwroot\assets\scss\plugins\_dripicons.scss
+wwwroot\assets\scss\plugins\_feather.scss
+wwwroot\assets\scss\plugins\_fontawesome.scss
+wwwroot\assets\scss\plugins\_maps.scss
+wwwroot\assets\scss\plugins\_materialdesignicons.scss
+wwwroot\assets\scss\plugins\_morris.scss
+wwwroot\assets\scss\plugins\_select2.scss
+wwwroot\assets\scss\plugins\_sparkline-chart.scss
+wwwroot\assets\scss\plugins\_sweetalert.scss
+wwwroot\assets\scss\plugins\_waves.scss
+wwwroot\assets\scss\structure\_footer.scss
+wwwroot\assets\scss\structure\_header.scss
+wwwroot\assets\scss\structure\_menu.scss
+wwwroot\assets\scss\theme.scss
+wwwroot\assets\scss\_variables.scss
+wwwroot\images\products\a542a988-414e-4e06-809b-b70492b94a47.png
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap.min.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap.min.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-reboot.min.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-reboot.min.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-reboot.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-reboot.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-grid.min.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-grid.min.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-grid.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\scss\plugins\css\bootstrap-grid.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\vectormap-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\validation-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\sweet-alert-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\sparklines-chart-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\quilljs-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\morris-chart-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\mask-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\knob-chart-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\google-chart-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\gmaps-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\fileuploads-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\datatables-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\dashboard-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\chartjs-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\calendar-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\pages\advanced-plugins-demo.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\js\waves.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\js\theme.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\js\simplebar.min.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\js\metismenu.min.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\js\jquery.min.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\js\bootstrap.bundle.min.js
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\images\maintenance.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\images\favicon.ico
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\images\500-error.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\images\404-error.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\fonts\feather.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\fonts\fa-solid-900.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\fonts\fa-regular-400.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\fonts\fa-brands-400.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\fonts\dripicons-v2.svg
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\theme.min.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\theme.min.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\theme.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\theme.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\icons.min.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\icons.min.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\icons.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\icons.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\bootstrap.min.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\bootstrap.min.css
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\bootstrap.css.map
+C:\Users\ASUS\Desktop\2025 Projeler\AuroraJoaillerie\AuroraJoaillerieWeb\wwwroot\assets\css\bootstrap.css

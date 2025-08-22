@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <partial name="_Header" />
+</head>
+<body class="bg-dark-primary font-sans text-light-text">
+
+    <header class="bg-dark-secondary/80 backdrop-blur-sm shadow-lg shadow-black/20 sticky top-0 z-50">
+        <partial name="_Navbar" />
+    </header>
+    <main class="container mx-auto px-6 py-12">
+        @RenderBody()
+    </main>
+
+    <footer class="bg-dark-secondary text-light-text mt-24 border-t border-brand-gold/20">
+        <div class="container mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div class="col-span-1 md:col-span-1">
+                <h3 class="text-2xl font-serif font-bold mb-4 text-brand-gold tracking-wider">ROYALE</h3>
+                <p class="text-subtle-text">Nesiller boyu sürecek anılar için, zarafet ve sanatla işlenmiş değerli mücevherler.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold text-lg mb-4 text-light-text tracking-wide">Kurumsal</h4>
+                <ul class="space-y-3">
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">Hakkımızda</a></li>
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">Mağazalarımız</a></li>
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">İletişim</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold text-lg mb-4 text-light-text tracking-wide">Müşteri Hizmetleri</h4>
+                <ul class="space-y-3">
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">Sıkça Sorulan Sorular</a></li>
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">Sipariş Takibi</a></li>
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">İade & Değişim</a></li>
+                    <li><a href="#" class="text-subtle-text hover:text-brand-gold transition">Garanti Koşulları</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold text-lg mb-4 text-light-text tracking-wide">Bizi Takip Edin</h4>
+                <div class="flex space-x-5">
+                    <a href="#" class="text-subtle-text hover:text-brand-gold transition"><i class="fab fa-facebook-f fa-lg"></i></a>
+                    <a href="#" class="text-subtle-text hover:text-brand-gold transition"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-subtle-text hover:text-brand-gold transition"><i class="fab fa-pinterest-p fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="bg-dark-primary py-4 border-t border-white/5">
+            <p class="text-center text-subtle-text text-sm">© 2025 ROYALE Mücevherat. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>

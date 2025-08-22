@@ -1,0 +1,32 @@
+﻿@model CategoryCreateViewModel
+@{
+	ViewData["Title"] = "Kategori Oluşturma";
+}
+
+<div class="card">
+	<div class="card-body">
+
+		<h4 class="card-title">Kategori Oluşturma</h4>
+		<p class="card-subtitle mb-4">Kategorileri bu form üzerinden oluşturabilirsin.</p>
+
+		<form asp-area="admin" asp-controller="category" asp-action="create" method="post">
+			@Html.AntiForgeryToken()
+			<div asp-validation-summary="All" class="text-danger"></div>
+			<div class="form-group">
+				<label asp-for="CategoryName">Kategori İsmi</label>
+				<input type="text" class="form-control" placeholder="Ürün ismini gir." asp-for="CategoryName">
+				<small id="emailHelp" class="form-text text-muted">Kategori ismi 100 harften fazla olamaz.</small>
+				<span class="text-danger" asp-validation-for="CategoryName"></span>
+			</div>
+			<div class="form-group mb-3">
+				<div class="custom-control custom-checkbox">
+					<input type="checkbox" class="custom-control-input" asp-for="IsActive">
+					<label class="custom-control-label" asp-for="IsActive">Kategori Aktif mi?</label>
+					<span class="text-danger" asp-validation-for="IsActive"></span>
+				</div>
+			</div>
+			<button type="submit" class="btn btn-primary waves-effect waves-light">Oluştur</button>
+		</form>
+
+	</div> <!-- end card-body-->
+</div> <!-- end card-->

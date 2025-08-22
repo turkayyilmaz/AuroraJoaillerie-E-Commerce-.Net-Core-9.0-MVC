@@ -1,0 +1,115 @@
+﻿@model ProductUpdateViewModel
+
+<div class="card">
+	<div class="card-body">
+
+		<h4 class="card-title">Ürün Güncelleştirme</h4>
+		<p class="card-subtitle mb-4">Ürünleri bu form üzerinden güncelleştirebilirsin.</p>
+
+		<form asp-area="admin" asp-controller="product" asp-action="update" method="post" enctype="multipart/form-data">
+			@Html.AntiForgeryToken()
+			<div asp-validation-summary="All" class="text-danger"></div>
+			<input type="hidden" asp-for="ProductId" />
+			<div class="form-group">
+				<label asp-for="ProductName">Ürün İsmi</label>
+				<input type="text" class="form-control" placeholder="Ürün ismini gir." asp-for="ProductName">
+				<small id="emailHelp" class="form-text text-muted">Ürün ismi 128 karakterden fazla olamaz.</small>
+				<span class="text-danger" asp-validation-for="ProductName"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="Description">Açıklama</label>
+				<input type="text" class="form-control" placeholder="Ürün açıklamasını gir." asp-for="Description">
+				<small id="emailHelp" class="form-text text-muted">Açıklama 2000 karakterden fazla olamaz.</small>
+				<span class="text-danger" asp-validation-for="Description"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="ShortDescription">Kısa Açıklama</label>
+				<input type="text" class="form-control" placeholder="Ürün kısa açıklamasını gir." asp-for="ShortDescription">
+				<small id="emailHelp" class="form-text text-muted">Kısa Açıklama 200 karakterden fazla olamaz.</small>
+				<span class="text-danger" asp-validation-for="ShortDescription"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="Price">Fiyat</label>
+				<input type="number" class="form-control" placeholder="Ürün fiyatını gir." asp-for="Price">
+				<small id="emailHelp" class="form-text text-muted"></small>
+				<span class="text-danger" asp-validation-for="Price"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="DiscountPrice">İndirim Fiyat</label>
+				<input type="number" class="form-control" placeholder="İndirim Ürün fiyatını gir." asp-for="DiscountPrice">
+				<small id="emailHelp" class="form-text text-muted">Bu alan zorunlu değildir!</small>
+				<span class="text-danger" asp-validation-for="DiscountPrice"></span>
+			</div>
+
+			<div class="form-group">
+				
+				<img src="~/images/products/@Model.ImageUrl" width="100px" />
+			</div>
+
+			<input type="hidden" asp-for="ImageUrl"/>
+
+			<div class="form-group">
+				<label asp-for="ImageFile">Resim</label>
+				<input type="file" class="form-control" asp-for="ImageFile"> 
+				<small class="form-text text-muted">Resim özellikleri: .jpg .jpeg .png olmalı.</small>
+				<span class="text-danger" asp-validation-for="ImageFile"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="SKU">SKU</label>
+				<input type="text" class="form-control" placeholder="SKU gir" asp-for="SKU">
+				<small id="emailHelp" class="form-text text-muted">50 Karakterden fazla olamaz.</small>
+				<span class="text-danger" asp-validation-for="SKU"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="StockQuantity">Stok</label>
+				<input type="number" class="form-control" placeholder="Stok gir" asp-for="StockQuantity">
+				<small id="emailHelp" class="form-text text-muted"></small>
+				<span class="text-danger" asp-validation-for="StockQuantity"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="Weight">Ağırlık</label>
+				<input type="number" class="form-control" placeholder="Ağırlık gir" asp-for="Weight">
+				<small id="emailHelp" class="form-text text-muted"></small>
+				<span class="text-danger" asp-validation-for="Weight"></span>
+			</div>
+
+			<div class="form-group">
+				<label asp-for="Tags">Etiketler</label>
+				<input type="text" class="form-control" placeholder="Etiketleri gir" asp-for="Tags">
+				<small id="emailHelp" class="form-text text-muted">*Etiketleri virgül ile boşluk olmadan ayırarak gir. Örnek: güzel,sevgi,harika</small>
+				<span class="text-danger" asp-validation-for="Weight"></span>
+			</div>
+
+			<div class="form-group mb-3">
+				<div class="custom-control custom-checkbox">
+					<input type="checkbox" class="custom-control-input" asp-for="IsActive">
+					<label class="custom-control-label" asp-for="IsActive">Ürün Aktif mi?</label>
+					<span class="text-danger" asp-validation-for="IsActive"></span>
+				</div>
+			</div>
+
+			<div class="form-group mb-3">
+				<div class="custom-control custom-checkbox">
+					<input type="checkbox" class="custom-control-input" asp-for="IsFeatured">
+					<label class="custom-control-label" asp-for="IsFeatured">Ürün Öne Çıkan mı olmalı?</label>
+					<span class="text-danger" asp-validation-for="IsFeatured"></span>
+				</div>
+			</div>
+
+			<div class="form-group mb-3">
+				<label asp-for="CategoryId">Kategori Seç</label>
+				<select asp-for="CategoryId" asp-items="@ViewBag.Categories" class="form-control">
+				</select>
+			</div>
+			<button type="submit" class="btn btn-primary waves-effect waves-light">Oluştur</button>
+		</form>
+
+	</div> <!-- end card-body-->
+</div> <!-- end card-->

@@ -1,0 +1,175 @@
+﻿@page
+@model AuroraJoaillerieWeb.Pages.CartModel
+@{
+
+}
+<!-- CART PAGE (HTML only, no JS) -->
+<section class="min-h-screen py-8">
+	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+		<h1 class="font-serif text-3xl md:text-4xl font-bold text-white mb-6">Sepetim</h1>
+		@if (Model.Cart.Items.Count == 0)
+		{
+			<div class="bg-dark-secondary rounded-xl shadow-lg p-10 text-center">
+				<div class="text-2xl md:text-3xl font-bold text-brand-gold mb-2">Sepetin boş</div>
+				<p class="text-light-text mb-6">Ürünleri eklemeye başlamak için mağazaya göz at.</p>
+				<a href="/product"
+				   class="inline-block bg-brand-gold text-dark-primary font-bold px-6 py-3 rounded-md hover:bg-opacity-90 transition-colors duration-300">
+					Alışverişe Devam Et
+				</a>
+			</div>
+		}
+		else
+		{
+			<!-- FILLED STATE -->
+			<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+				<!-- SOL: Ürünler -->
+				<div class="lg:col-span-2 space-y-4">
+					<!-- CART ITEM -->
+					@foreach (var product in Model.Cart.Items)
+					{
+						<article class="bg-dark-secondary rounded-lg overflow-hidden shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+							<div class="flex flex-col sm:flex-row">
+								<!-- Görsel -->
+								<div class="sm:w-40 sm:h-40 w-full h-56 overflow-hidden">
+									<img src="~/images/products/@product.Product.ImageUrl"
+										 alt="@product.Product.ProductName" class="w-full h-full object-cover">
+								</div>
+
+								<!-- Bilgiler -->
+								<div class="flex-1 p-5">
+									<div class="flex items-start justify-between gap-4">
+										<div>
+											<h3 class="font-serif text-xl font-bold text-white">@product.Product.ProductName</h3>
+											<p class="text-light-text mt-1 line-clamp-2">@product.Product.ShortDescription</p>
+										</div>
+
+										<!-- Kaldır (server tarafında handle edilecek) -->
+										<form action="/cart/remove" method="post" class="shrink-0">
+											<input type="hidden" name="productId" value="1">
+											<button type="submit" class="text-sm text-light-text hover:text-brand-gold transition-colors duration-200">
+												Kaldır
+											</button>
+										</form>
+									</div>
+
+									<div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+										<!-- Fiyat -->
+										<div>
+											<span class="text-brand-gold text-xl font-bold">@product.Product.Price.ToString("C")</span>
+											<span class="text-light-text ml-2 text-sm">/ @product.Quantity</span>
+										</div>
+
+										<!-- Adet kontrol (JS yok; server’a post eder) -->
+										<form action="/cart/update-quantity" method="post" class="flex items-center gap-2">
+											<input type="hidden" name="productId" value="1">
+											<button type="submit" name="delta" value="-1"
+													class="px-3 py-2 bg-dark-secondary rounded-sm shadow hover:-translate-y-0.5 transform transition-all duration-200 text-white">
+												−
+											</button>
+
+											<input type="number" name="quantity"
+												   class="w-16 text-center bg-dark-secondary text-white rounded-sm py-2"
+												   min="1" value="1">
+
+											<button type="submit" name="delta" value="+1"
+													class="px-3 py-2 bg-dark-secondary rounded-sm shadow hover:-translate-y-0.5 transform transition-all duration-200 text-white">
+												+
+											</button>
+
+											<button type="submit"
+													class="px-3 py-2 bg-brand-gold text-dark-primary font-bold rounded-sm hover:bg-opacity-90 transition-colors duration-300 text-sm">
+												Güncelle
+											</button>
+										</form>
+										<form asp-page-handler="Remove" method="post">
+											<input type="hidden" name="Id" value="@product.Product.ProductId" />
+											<button type="submit"
+													class="px-3 py-2 bg-brand-gold text-dark-primary font-bold rounded-sm hover:bg-opacity-90 transition-colors duration-300 text-sm">
+												Sil
+											</button>
+										</form>
+
+										<!-- Satır toplam (server hesaplayıp basacak) -->
+										<div class="text-right sm:text-left">
+											<div class="text-light-text text-sm">Ara Toplam</div>
+											<div class="text-brand-gold text-xl font-bold">@((product.Product.Price * product.Quantity).ToString("C"))</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</article>
+
+					}
+
+				</div>
+
+				<!-- SAĞ: Özet -->
+				<aside class="bg-dark-secondary rounded-lg shadow-lg p-6 h-max">
+					<h2 class="font-serif text-2xl font-bold text-white mb-4">Sipariş Özeti</h2>
+
+					@* <!-- Kupon -->
+				<form action="/cart/apply-coupon" method="post" class="mb-6">
+					<label class="block text-light-text text-sm mb-2" for="coupon">Kupon Kodu</label>
+					<div class="flex gap-2">
+						<input id="coupon" name="coupon" type="text" placeholder="KUPON10"
+							   class="flex-1 bg-dark-secondary text-white rounded-sm px-3 py-2 shadow">
+						<button type="submit"
+								class="bg-brand-gold text-dark-primary font-bold px-4 py-2 rounded-sm hover:bg-opacity-90 transition-colors duration-300">
+							Uygula
+						</button>
+					</div>
+					<!-- Sunucu tarafı mesajını buraya bas -->
+					<!-- <p class="text-light-text text-sm mt-2">Kupon uygulandı: %10 indirim.</p> -->
+				</form> *@
+
+					<!-- Toplamlar (server hesaplayıp basacak) -->
+					<div class="space-y-2 mb-6">
+						<div class="flex items-center justify-between">
+							<span class="text-light-text">Ara Toplam</span>
+							<span class="text-white font-semibold">₺1.998,90</span>
+						</div>
+						<div class="flex items-center justify-between">
+							<span class="text-light-text">Kargo</span>
+							<span class="text-white font-semibold">₺0,00</span>
+						</div>
+						<div class="flex items-center justify-between">
+							<span class="text-light-text">Vergi (KDV)</span>
+							<span class="text-white font-semibold">₺399,78</span>
+						</div>
+						<div class="flex items-center justify-between">
+							<span class="text-light-text">Kupon İndirimi</span>
+							<span class="text-brand-gold font-semibold">−₺0,00</span>
+						</div>
+						<hr class="opacity-20">
+						<div class="flex items-center justify-between">
+							<span class="text-white text-lg font-bold">Toplam</span>
+							<span class="text-brand-gold text-2xl font-bold">₺2.398,68</span>
+						</div>
+					</div>
+
+					<!-- Aksiyonlar -->
+					<div class="space-y-2">
+						<form asp-controller="order" asp-action="checkout" method="get">
+							<button type="submit"
+									class="w-full bg-brand-gold text-dark-primary font-bold px-4 py-3 rounded-md hover:bg-opacity-90 transition-colors duration-300">
+								Ödeme Adımına Geç
+							</button>
+						</form>
+
+						<a href="/product"
+						   class="block text-center text-light-text hover:text-brand-gold transition-colors duration-200">
+							Alışverişe Devam Et
+						</a>
+
+						<form action="/cart/clear" method="post" class="pt-1">
+							<button type="submit"
+									class="w-full bg-dark-secondary text-light-text font-semibold px-4 py-2 rounded-sm shadow hover:text-brand-gold transition-colors duration-200">
+								Sepeti Temizle
+							</button>
+						</form>
+					</div>
+				</aside>
+			</div>
+		}
+	</div>
+</section>

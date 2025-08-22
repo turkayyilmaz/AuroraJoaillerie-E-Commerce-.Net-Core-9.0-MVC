@@ -1,0 +1,50 @@
+﻿@page
+<!-- Order Completed / Success Page (HTML + Tailwind) -->
+<section class="min-h-screen py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Başlık & Onay Kartı -->
+        <div class="bg-dark-secondary rounded-xl shadow-lg p-8 md:p-10 text-center mb-8">
+            <div class="mx-auto h-16 w-16 rounded-full bg-emerald-600/20 flex items-center justify-center mb-4">
+                <!-- Check Icon -->
+                <svg aria-hidden="true" class="h-8 w-8 text-emerald-400" viewBox="0 0 24 24" fill="none">
+                    <path d="M20 7L9 18l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="sr-only">Sipariş başarıyla oluşturuldu</span>
+            </div>
+        </div>
+
+        <!-- İçerik Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Sol: Sipariş Özeti -->
+            <article class="lg:col-span-2 space-y-6">
+                <!-- Sipariş Bilgileri -->
+                <div class="bg-dark-secondary rounded-xl shadow-lg p-6">
+                    <h2 class="font-serif text-2xl font-bold text-white mb-4">Sipariş Özeti</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                        <div class="bg-dark-secondary/60 rounded-lg p-4 border border-gray-700/50">
+                            <p class="text-light-text">Sipariş No</p>
+                            <p class="text-white font-semibold">@OrderId</p>
+                        </div>
+                        <div class="bg-dark-secondary/60 rounded-lg p-4 border border-gray-700/50">
+                            <p class="text-light-text">Tarih</p>
+                            <p class="text-white font-semibold">20 Ağustos 2025</p>
+                        </div>
+                        <div class="bg-dark-secondary/60 rounded-lg p-4 border border-gray-700/50">
+                            <p class="text-light-text">Durum</p>
+                            <p class="text-emerald-400 font-semibold">Onaylandı</p>
+                        </div>
+                    </div>
+                </div>
+
+            </article>
+        </div>
+
+       
+    </div>
+</section>
+@functions{
+    // SupportsGet = true yazıldığı için, bu property QueryString’den (URL parametrelerinden) de değer alabilir.
+    [BindProperty(SupportsGet = true)]
+    public string? OrderId { get; set; }
+
+}

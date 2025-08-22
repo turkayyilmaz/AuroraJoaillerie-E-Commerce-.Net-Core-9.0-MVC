@@ -1,0 +1,25 @@
+﻿<nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="#" class="text-3xl font-serif font-bold text-brand-gold tracking-wider">
+        ROYALE
+    </a>
+
+    <div class="hidden md:flex items-center space-x-8">
+        <a href="/" class="text-light-text hover:text-brand-gold transition duration-300">Anasayfa</a>
+        <a href="/product" class="text-light-text hover:text-brand-gold transition duration-300">Ürünler</a>
+        <a href="/about" class="text-light-text hover:text-brand-gold transition duration-300">Hakkımızda</a>
+    </div>
+
+    <div class="flex items-center space-x-6">
+        <button class="text-subtle-text hover:text-brand-gold transition duration-300">
+            <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+        </button>
+        
+        @await Component.InvokeAsync("_CartSummary")
+        <a href="" class="hidden md:block text-subtle-text hover:text-brand-gold transition duration-300">
+            <i class="fa-solid fa-user fa-lg"></i>
+        </a>
+        <button class="md:hidden text-subtle-text">
+            <i class="fa-solid fa-bars fa-lg"></i>
+        </button>
+    </div>
+</nav>

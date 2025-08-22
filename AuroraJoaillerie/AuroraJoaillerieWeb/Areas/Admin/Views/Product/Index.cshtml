@@ -1,0 +1,109 @@
+﻿	@model ProductListViewModel
+@{
+	ViewData["Title"] = "Ürünler";
+	int count = 0;
+}
+@if(!Model.Products.Any())
+{
+	<div class="alert alert-warning" role="alert">
+		<i class="bi bi-exclamation-triangle-fill"></i> @* İsteğe bağlı: Bootstrap Icon ekleyebilirsiniz *@
+		Gösterilecek ürün bulunamadı.
+	</div>
+}
+<div class="row">
+	<div class="col-12">
+		<div class="card">
+			<div class="card-body">
+				<h4 class="card-title">Ürünler</h4>
+				<table id="basic-datatable" class="table dt-responsive nowrap">
+					<thead>
+						<tr>
+							<th>No</th>
+							<th>Resim</th>
+							<th>Ürün Adı</th>
+							<th>Açıklama</th>
+							<th>Fiyat</th>
+							<th>İndirim</th>
+							<th>Stok</th>
+							<th>Detaylar</th>
+							<th>İşlemler</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						@foreach (var item in Model.Products)
+						{
+							count++;
+							string desc = string.IsNullOrEmpty(item.Description)
+							? "Yok"
+							: (item.Description.Length <= 100 ? item.Description : item.Description.Substring(0, 100) + "...");
+
+							<tr>
+								<td>@count</td>
+								<td>
+									@if (!string.IsNullOrEmpty(item.ImageUrl))
+									{
+										<img src="~/images/products/@item.ImageUrl" alt="@item.ProductName" style="width: 60px; height: auto; border-radius: 4px;" />
+									}
+									else
+									{
+										<span class="badge badge-soft-danger">Resim Yok</span>
+									}
+								</td>
+								<td>@item.ProductName</td>
+								<td>@desc</td>
+								<td>@item.Price.ToString("C")</td>
+								<td>
+									@if (item.DiscountPrice.HasValue)
+									{
+										@item.DiscountPrice.Value.ToString("C")
+									}
+									else
+									{
+										<span>-</span>
+									}
+								</td>
+								<td>@item.StockQuantity</td>
+								<td>
+									<p class="mb-0"><strong>SKU:</strong> @item.SKU</p>
+									<p class="mb-0"><strong>Kategori:</strong> @item.CategoryName</p>
+									<p class="mb-0"><strong>Aktif:</strong> @(item.IsActive ? "Evet" : "Hayır")</p>
+									<p class="mb-0"><strong>Öne Çıkan:</strong> @(item.IsFeatured ? "Evet" : "Hayır")</p>
+								</td>
+								<td>
+									<a asp-area="admin" asp-controller="product" asp-action="update" asp-route-id="@item.ProductId" class="btn btn-sm btn-primary"><i class="mdi mdi-lead-pencil"></i> Düzenle</a>
+									<a asp-area="admin" asp-controller="product" asp-action="delete" asp-route-id="@item.ProductId" class="btn btn-sm btn-danger" onclick="return confirm('Bu Ürünü Silmek İstediğinizden Emin Misiniz?')"><i class="mdi mdi-delete"></i> Sil</a>
+								</td>
+							</tr>
+						}
+					</tbody>
+				</table>
+			</div> <!-- end card body-->
+		</div> <!-- end card -->
+	</div><!-- end col-->
+</div>
+
+@* Sadece birden fazla sayfa varsa sayfalama kontrolünü göster *@
+@if (Model.PageInfo.TotalPages > 1)
+{
+	<nav aria-label="Page navigation">
+		<ul class="pagination justify-content-end">
+
+			<li class="page-item @(Model.PageInfo.HasPreviousPage ? "" : "disabled")">
+				<a class="page-link" href="@Url.Action("Index", new { page = Model.PageInfo.CurrentPage - 1 })">Previous</a>
+			</li>
+
+			@for (int i = 1; i <= Model.PageInfo.TotalPages; i++)
+			{
+				<li class="page-item @(i == Model.PageInfo.CurrentPage ? "active" : "")">
+					<a class="page-link" href="@Url.Action("Index", new { page = i })">@i</a>
+				</li>
+			}
+
+			<li class="page-item @(Model.PageInfo.HasNextPage ? "" : "disabled")">
+				<a class="page-link" href="@Url.Action("Index", new { page = Model.PageInfo.CurrentPage + 1 })">Next</a>
+			</li>
+
+		</ul>
+	</nav>
+}

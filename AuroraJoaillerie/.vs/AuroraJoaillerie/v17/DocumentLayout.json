@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|c:\\users\\asus\\desktop\\2025 projeler\\aurorajoaillerie\\aurorajoaillerieweb\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|solutionrelative:aurorajoaillerieweb\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|c:\\users\\asus\\desktop\\2025 projeler\\aurorajoaillerie\\aurorajoaillerieweb\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|solutionrelative:aurorajoaillerieweb\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|c:\\users\\asus\\desktop\\2025 projeler\\aurorajoaillerie\\aurorajoaillerieweb\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|solutionrelative:aurorajoaillerieweb\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|c:\\users\\asus\\desktop\\2025 projeler\\aurorajoaillerie\\aurorajoaillerieweb\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|solutionrelative:aurorajoaillerieweb\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|c:\\users\\asus\\desktop\\2025 projeler\\aurorajoaillerie\\aurorajoaillerieweb\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|solutionrelative:aurorajoaillerieweb\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|c:\\users\\asus\\desktop\\2025 projeler\\aurorajoaillerie\\aurorajoaillerieweb\\pages\\completed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D7D5250-620A-4C9E-A603-0D60526F4918}|AuroraJoaillerieWeb\\AuroraJoaillerieWeb.csproj|solutionrelative:aurorajoaillerieweb\\pages\\completed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "AuroraJoaillerieWeb\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "AuroraJoaillerieWeb\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:08:07.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "AuroraJoaillerieWeb\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Entities\\Order.cs",
+              "RelativeToolTip": "AuroraJoaillerieWeb\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T06:08:04.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "AuroraJoaillerieWeb\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "AuroraJoaillerieWeb\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T05:55:51.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckOut.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Views\\Order\\CheckOut.cshtml",
+              "RelativeDocumentMoniker": "AuroraJoaillerieWeb\\Views\\Order\\CheckOut.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Views\\Order\\CheckOut.cshtml",
+              "RelativeToolTip": "AuroraJoaillerieWeb\\Views\\Order\\CheckOut.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAswDYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T05:46:07.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Completed.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Pages\\Completed.cshtml",
+              "RelativeDocumentMoniker": "AuroraJoaillerieWeb\\Pages\\Completed.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Pages\\Completed.cshtml",
+              "RelativeToolTip": "AuroraJoaillerieWeb\\Pages\\Completed.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAC0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:35:36.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Models\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "AuroraJoaillerieWeb\\Models\\OrderViewModel.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\2025 Projeler\\AuroraJoaillerie\\AuroraJoaillerieWeb\\Models\\OrderViewModel.cs",
+              "RelativeToolTip": "AuroraJoaillerieWeb\\Models\\OrderViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAywBEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T05:53:27.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

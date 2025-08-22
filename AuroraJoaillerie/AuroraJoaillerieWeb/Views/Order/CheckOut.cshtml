@@ -1,0 +1,135 @@
+﻿@model OrderViewModel
+@{
+	ViewData["Title"] = "Tercihlerim";
+}
+
+<section class="min-h-screen py-8">
+	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+		<h1 class="font-serif text-3xl md:text-4xl font-bold text-white mb-6">Tercihlerim</h1>
+
+		<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+			<!-- SOL: İletişim Bilgileri -->
+			<div class="lg:col-span-2 space-y-4">
+				<article class="bg-dark-secondary rounded-lg overflow-hidden shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+					<div class="p-6">
+						<h2 class="font-serif text-2xl font-bold text-white mb-4">İletişim Bilgileri</h2>
+
+						<form asp-controller="order" asp-action="CheckOut" method="post" class="space-y-5">
+							<div asp-validation-summary="All" class="text-red-500"></div>
+							<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+								<!-- Name -->
+								<div>
+									<label asp-for="Name" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="Name" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Ad Soyad" />
+									<span asp-validation-for="Name" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- City -->
+								<div>
+									<label asp-for="City" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="City" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Şehir" />
+									<span asp-validation-for="City" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- Phone -->
+								<div>
+									<label asp-for="Phone" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="Phone" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Telefon" />
+									<span asp-validation-for="Phone" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- Email -->
+								<div>
+									<label asp-for="Email" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="Email" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="E-posta" />
+									<span asp-validation-for="Email" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- Address -->
+								<div class="md:col-span-2">
+									<label asp-for="AdressLine" class="block text-light-text text-sm mb-2"></label>
+									<textarea asp-for="AdressLine" rows="3" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Adres"></textarea>
+									<span asp-validation-for="AdressLine" class="text-brand-gold text-sm"></span>
+								</div>
+							</div>
+							<h2 class="font-serif text-2xl font-bold text-white mb-4">Ödeme Bilgileri</h2>
+							<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+								<!-- Name -->
+								<div>
+									<label asp-for="CartName" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="CartName" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Kart Sahibinin Adı" />
+									<span asp-validation-for="CartName" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- City -->
+								<div>
+									<label asp-for="CartNumber" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="CartNumber" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Kart Numarası" />
+									<span asp-validation-for="CartNumber" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- Phone -->
+								<div>
+									<label asp-for="ExpirationMonth" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="ExpirationMonth" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Kart Ayı" />
+									<span asp-validation-for="ExpirationMonth" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- Email -->
+								<div>
+									<label asp-for="ExpirationYear" class="block text-light-text text-sm mb-2"></label>
+									<input asp-for="ExpirationYear" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="Kart Yılı" />
+									<span asp-validation-for="ExpirationYear" class="text-brand-gold text-sm"></span>
+								</div>
+
+								<!-- Address -->
+								<div class="md:col-span-2">
+									<label asp-for="Cvc" class="block text-light-text text-sm mb-2"></label>
+									<textarea asp-for="Cvc" rows="3" class="w-full bg-dark-secondary text-white rounded-sm px-3 py-2 shadow" placeholder="CVC"></textarea>
+									<span asp-validation-for="Cvc" class="text-brand-gold text-sm"></span>
+								</div>
+							</div>
+							<hr class="opacity-20 my-4" />
+							<div class="space-y-4">
+								<h2 class="font-serif text-2xl font-bold text-white mb-4">Sepet Özeti</h2>
+
+								@foreach (var item in Model.Cart.Items)
+								{
+									<div class="flex items-center justify-between bg-dark-secondary rounded-lg px-4 py-3 shadow">
+										<div>
+											<h4 class="text-white font-semibold">@item.Product.ProductName</h4>
+											<p class="text-light-text text-sm">@item.Quantity adet</p>
+										</div>
+										<span class="text-brand-gold font-bold">
+											@(Model.Cart.CalculateTotal().ToString("C"))
+										</span>
+									</div>
+								}
+							</div>
+
+							<div class="space-y-3">
+								<h3 class="font-serif text-xl font-bold text-white">İlgi Alanlarım</h3>
+								<p class="text-light-text text-sm">Size uygun ürün ve içerikleri gösterebilmemiz için seçiniz.</p>
+							</div>
+
+							<div class="pt-2">
+								<button type="submit" class="bg-brand-gold text-dark-primary font-bold px-5 py-3 rounded-md hover:bg-opacity-90 transition-colors duration-300">
+									Kaydet
+								</button>
+								<a href="/product" class="inline-block ml-3 text-light-text hover:text-brand-gold transition-colors duration-200">
+									Alışverişe Dön
+								</a>
+							</div>
+
+							<div class="mt-3">
+								<div asp-validation-summary="ModelOnly" class="text-brand-gold text-sm"></div>
+							</div>
+						</form>
+					</div>
+				</article>
+			</div>
+
+			<!-- SAĞ: Özet / Bilgilendirme -->
+		</div>
+	</div>
+</section>

@@ -1,0 +1,20 @@
+﻿@model List<CategoryViewModels>
+<aside class="w-full md:w-1/4 lg:w-1/5">
+	<div class="bg-dark-secondary p-6 rounded-lg shadow-lg">
+		<h3 class="font-serif text-2xl font-bold mb-6 border-b border-gray-600 pb-3 text-white">Kategoriler</h3>
+
+		<ul class="space-y-3">
+			<li><a href="/product/index" class="@(ViewBag.SelectedCategory == "index" ? "block font-semibold text-brand-gold hover:translate-x-1 transition-transform duration-200" : "block text-light-text hover:text-brand-gold hover:translate-x-1 transition-all duration-200")">Tüm Ürünler</a></li>
+			@foreach (var item in Model)
+			{
+				<li>
+					<a asp-controller="product" asp-action="index" asp-route-category="@item.Url"
+					   class="
+					@(ViewBag.SelectedCategory == item.Url ? "block font-semibold text-brand-gold hover:translate-x-1 transition-transform duration-200" : "block text-light-text hover:text-brand-gold hover:translate-x-1 transition-all duration-200")">
+						@item.CategoryName
+					</a>
+				</li>
+			}
+		</ul>
+	</div>
+</aside>

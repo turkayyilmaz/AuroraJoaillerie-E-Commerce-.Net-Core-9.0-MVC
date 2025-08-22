@@ -1,0 +1,17 @@
+﻿@model Cart
+
+<a href="/cart" class="flex items-center text-subtle-text hover:text-brand-gold transition duration-300">
+    <div class="relative">
+        <i class="fa-solid fa-cart-shopping fa-lg"></i>
+        @if (Model?.Items.Count > 0)
+        {
+            <span class="absolute -top-2 -right-2 bg-brand-gold text-dark-primary text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center">
+                @Model.Items.Sum(x => x.Quantity)
+            </span>
+        }
+    </div>
+    @if (Model?.Items.Count > 0)
+    {
+        <small class="ml-2">@Model?.CalculateTotal()</small>
+    }
+</a>
